@@ -1,1 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RED SANS - Plotagens</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: Arial, sans-serif;
+      background: #000000;
+      color: #ffffff;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      color: #ff0000;
+      font-size: 1.5rem;
+    }
+
+    .grid-plotagens {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #0d0d0d;
+      border: 1px solid #262626;
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+    }
+
+    .card button {
+      width: 100%;
+      padding: 10px;
+      border: 0;
+      border-radius: 8px;
+      background: #ff0000;
+      color: #ffffff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>RED SANS - Plotagens</h1>
+
+  <div class="grid-plotagens">
+    <article class="card">
+      <img src="red-sans-plotagens-v2/Screenshot_2026-12-25-14-03-52-07_1f92d361f43517d18129774926dca57e.jpg" alt="Plotagem Red Sans 1">
+      <h2>PLOTAGEM REDSANS FR 1</h2>
+      <button onclick="copiarCodigo('CODIGO_DO_CARRO_1')">Copiar código</button>
+    </article>
+
+    <article class="card">
+      <img src="red-sans-plotagens-v2/IMG_20261227_131324.jpg" alt="Plotagem Red Sans 2">
+      <h2>PLOTAGEM REDSANS FR 2</h2>
+      <button onclick="copiarCodigo('CODIGO_DO_CARRO_2')">Copiar código</button>
+    </article>
+
+    <article class="card">
+      <img src="red-sans-plotagens-v2/IMG_20261227_131340.jpg" alt="Plotagem Red Sans 3">
+      <h2>PLOTAGEM REDSANS FR 3</h2>
+      <button onclick="copiarCodigo('CODIGO_DO_CARRO_3')">Copiar código</button>
+    </article>
+  </div>
+
+  <script>
+    function copiarCodigo(codigo) {
+      navigator.clipboard.writeText(codigo);
+      alert("Código copiado: " + codigo);
+    }
+  </script>
+</body>
+</html>
 
